@@ -1,0 +1,21 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore your virtual environment folder
+myenv/
+
+# VS Code settings (if you use it)
+.vscode/
+
+# Environment variables
+.env
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# Docker-related (if you log things)
+*.log
+*.pid
